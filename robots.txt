@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anilove-india.onrender.com/sitemap.xml
